@@ -1,0 +1,39 @@
+@keyframes appear{
+    0%{
+        opacity: 0%;
+    }
+    100%{
+        opacity: 100%;
+    }
+}
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#222;
+    color:white;
+
+    font-family:Arial;
+    opacity: 0%;
+    animation: appear 2s forwards;
+}
+
+.container{
+    text-align:center;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    font-size:18px;
+    border-radius: 10px;
+    transition: 1s;
+}
+button:hover{
+    transform: scale(1.2);
+    background : yellow;
+}
